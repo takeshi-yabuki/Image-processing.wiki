@@ -126,6 +126,26 @@
 
 # NPR(Non-Photorealistic Rendering)
 
+# エッジ
+
+# Bilateral
+
+# 形態作用素
+- Erosion(収縮):
+- Dilation(膨張):
+- Opening(穴あけ):
+- Closing(穴埋め):
+- Top Hat:
+- Bottom Hat:
+
+# HDRI
+
+# SIFT & HOG
+
+# k-means
+
+
+
 
 
 
