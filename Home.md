@@ -26,6 +26,7 @@
 ## 明度(brightness/value/intensity)
 
 ## 明度と彩度の分類（トーン）
+![knowledge_img_pccs08](https://user-images.githubusercontent.com/18392598/95575773-4677ce80-0a6a-11eb-823f-585424e083b8.jpg)
 
 
 
