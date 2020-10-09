@@ -16,6 +16,18 @@
 ## ゲイン
 * 信号の増幅
 
+## 色相（Hue）
+## 彩度(Saturation/Chroma)
+## 明度(brightness/value/intensity)
+
+## 明度と彩度の分類（トーン）
+
+
+
+
+
+
+
 ## ホワイトバランス
 ## 色温度
 
