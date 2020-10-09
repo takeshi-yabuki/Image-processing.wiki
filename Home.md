@@ -61,6 +61,7 @@ horizonal_mb = cv2.filter2D(img, -1, kernel_h)
   
 # Save the outputs. 
 cv2.imwrite('car_vertical.jpg', vertical_mb) 
+cv2.imwrite('car_horizontal.jpg', horizonal_mb) 
 ````
 
 ## ゲイン
