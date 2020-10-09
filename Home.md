@@ -28,6 +28,12 @@
 ## 明度と彩度の分類（トーン）
 ![knowledge_img_pccs08](https://user-images.githubusercontent.com/18392598/95575773-4677ce80-0a6a-11eb-823f-585424e083b8.jpg)
 
+## 色相環
+
+## 補色
+![c1813ab8c63ec3e45d1576567faaf273-864x576](https://user-images.githubusercontent.com/18392598/95576031-b71eeb00-0a6a-11eb-905d-a34042966e63.jpg)
+
+
 
 
 
