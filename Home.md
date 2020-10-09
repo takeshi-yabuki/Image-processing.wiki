@@ -66,8 +66,65 @@
 * ２４ビットカラー（16,777,216）True Color 
 * ３２ビットカラー（16,777,216）Full Color　２４ビットカラー ＋　8bit(透過)
 
+# 限定色表示
+- 均等量子化法.
+- 頻度法.
+- ハーフトーニング・ディザ法
 
+# ディザ処理
+- 誤差拡散法(Error Diffusion)
+- 濃度パターン法
+- Bayer型ディザ法
 
+# ネガポジ反転
+
+# アフィン変換
+- 拡大 縮小 平行移動　回転
+- 順変換と逆変換
+- 補間
+
+# 二値化
+- 大津の二値化
+- 多値化と二値化
+- ラべリング
+
+# 領域抽出法
+- エッジ抽出
+- コーナー検出
+- テンプレートマッチング
+- 線・円・形状抽出
+
+# Mean Shift法
+# Graph Cuts法
+# Region Growing法
+
+# ボロノイ図
+# モーフィング
+- クロスディゾルブ
+
+# アフィン変換
+# スプライン補間
+# RBF (Radial Basis Function)
+
+# マスク
+
+# Image Analogy
+
+# Blending
+
+# Poisson Matting２
+
+# Image Harmonization
+
+# PIE
+
+# 画像フォーマット
+- 圧縮
+- 可逆符号化
+- 連長圧縮
+- ハフマン符号化
+
+# NPR(Non-Photorealistic Rendering)
 
 
 
