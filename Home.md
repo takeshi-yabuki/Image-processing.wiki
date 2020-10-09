@@ -4,6 +4,20 @@
 * 16 x 16 = 256 (0-255) モノクロ　RGBなど
 * カラーからグレースケールに変換する場合、一番影響があるのはG（緑）の値
 
+````python
+import cv2
+import numpy as np
+from matplotlib import pyplot as plt
+
+img = cv2.imread('home.jpg')
+color = ('b','g','r')
+for i,col in enumerate(color):
+    histr = cv2.calcHist([img],[i],None,[256],[0,256])
+    plt.plot(histr,color = col)
+    plt.xlim([0,256])
+plt.show()
+````
+
 ## ヒストグラムと統計量
 * 人、風景、文字などは、それぞれヒストグラムが異なる
 * 同じ対象の場合は、色相や画像の輝度の値の分布である程度画像が、推測できる
