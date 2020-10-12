@@ -66,6 +66,7 @@ cv2.imwrite('car_horizontal.jpg', horizonal_mb)
 
 ## ゲイン
 * 信号の増幅
+ISO800
 
 ## ホワイトバランス
 ## 色温度
