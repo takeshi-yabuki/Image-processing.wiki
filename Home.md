@@ -74,7 +74,8 @@ ISO800
 ## ステレオビジョン
 
 ## 色相（Hue）
-![hsv](https://user-images.githubusercontent.com/18392598/96094201-08febf80-0f08-11eb-96fc-0b6cf690c4ae.png)
+![hsv](https://user-images.githubusercontent.com/18392598/96094377-43685c80-0f08-11eb-91fb-17db4b72ee56.png)
+
 ## 彩度(Saturation/Chroma)
 ## 明度(brightness/value/intensity)
 
