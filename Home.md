@@ -76,6 +76,51 @@ ISO800
 ## 色相（Hue）
 ![hsv](https://user-images.githubusercontent.com/18392598/96094377-43685c80-0f08-11eb-91fb-17db4b72ee56.png)
 
+````python
+# coding:utf-8
+import sys
+import cv2
+import numpy as np
+from skimage import data
+from skimage import io as skio
+from matplotlib import pyplot as plt
+
+if __name__ == '__main__':
+
+    #img = data.astronaut()
+    #h,w,c = img.shape
+    #img = img[:,:h]
+    #img = cv2.resize(img, (256, 256))
+    #h,w,c = img.shape
+
+
+    img_path = sys.argv[1]
+    img = cv2.imread(img_path)
+    img = cv2.resize(img, (256, 400))
+    h,w,c = img.shape
+
+    m = 4
+    mm = 4**2
+
+    imgs = []
+    for i in range(mm):
+        ang = int(i*(180//mm))
+        print ang
+        hsv = cv2.cvtColor(img, cv2.COLOR_RGB2HSV)
+        hsv = hsv.astype(np.uint16) # uint8だと255以上で不定になるので型を変更
+        hsv[:,:,0] = (hsv[:,:,0]+ang)%180
+        hsv = hsv.astype(np.uint8) # 型を戻す
+        dst = cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB)
+        imgs.append(dst)
+
+    imgs = np.array(imgs)
+    imgs = imgs.reshape(m,m,h,w,c)
+    imgs = imgs.transpose(0,2,1,3,4)
+    imgs = imgs.reshape(m*h,m*w,c)
+
+    skio.imsave('hsv.png', imgs)
+````
+
 ## 彩度(Saturation/Chroma)
 ## 明度(brightness/value/intensity)
 
